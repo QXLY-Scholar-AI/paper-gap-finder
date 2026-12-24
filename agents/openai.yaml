@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文选题与缺口核验"
+  short_description: "对读研究条件，反查最相近的论文，筛出可检验的研究问题"
+  default_prompt: "请用 $paper-gap-finder 逐篇对照文献，反查最可能推翻创新点的工作，给出一个值得继续核验的问题和放弃条件。"
